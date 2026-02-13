@@ -1,0 +1,488 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|c:\\users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\main.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|solutionrelative:serviceprovide(project)\\main.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\mybookings.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|solutionrelative:serviceprovide(project)\\mybookings.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\bookservice.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|solutionrelative:serviceprovide(project)\\bookservice.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\userpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|solutionrelative:serviceprovide(project)\\userpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_DELL_ONEDRIVE_DOCUMENTS_SERVICE_DB.MDF/True/SqlTable/dbo.Users.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dell\\AppData\\Local\\Temp\\i1web5cj..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\workermain.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|solutionrelative:serviceprovide(project)\\workermain.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|c:\\users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\workerdashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|solutionrelative:serviceprovide(project)\\workerdashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|c:\\users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\workerdashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|solutionrelative:serviceprovide(project)\\workerdashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\admindashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|solutionrelative:serviceprovide(project)\\admindashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\admindashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|solutionrelative:serviceprovide(project)\\admindashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dell\\AppData\\Local\\Temp\\lbil45qv..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|c:\\users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\payment.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|solutionrelative:serviceprovide(project)\\payment.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\wallet.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|solutionrelative:serviceprovide(project)\\wallet.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\main.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|solutionrelative:serviceprovide(project)\\main.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dell\\AppData\\Local\\Temp\\xiu34biz..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\workerprofile.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|solutionrelative:serviceprovide(project)\\workerprofile.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\workerprofile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|solutionrelative:serviceprovide(project)\\workerprofile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\workermain.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|solutionrelative:serviceprovide(project)\\workermain.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_DELL_ONEDRIVE_DOCUMENTS_SERVICE_DB.MDF/True/SqlTable/dbo.WorkerProfile.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dell\\AppData\\Local\\Temp\\aado4g3c..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\bookservice.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|solutionrelative:serviceprovide(project)\\bookservice.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_DELL_ONEDRIVE_DOCUMENTS_SERVICE_DB.MDF/True/SqlTable/dbo.Services.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\workerbookings.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|solutionrelative:serviceprovide(project)\\workerbookings.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dell\\AppData\\Local\\Temp\\mcshxbaj..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\userpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|solutionrelative:serviceprovide(project)\\userpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dell\\AppData\\Local\\Temp\\11zvnfgx..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_DELL_ONEDRIVE_DOCUMENTS_SERVICE_DB.MDF/True/SqlTable/dbo.Workers.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\userprofile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7E023137-236A-4D99-AC7A-F6660EF0A2C3}|serviceprovide(project)\\serviceprovide(project).csproj|solutionrelative:serviceprovide(project)\\userprofile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dell\\AppData\\Local\\Temp\\lbil45qv..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dell\\AppData\\Local\\Temp\\lbil45qv..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dell\\AppData\\Local\\Temp\\i1web5cj..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dell\\AppData\\Local\\Temp\\i1web5cj..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "dbo.Users [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_DELL_ONEDRIVE_DOCUMENTS_SERVICE_DB.MDF/True/SqlTable/dbo.Users.sql",
+              "ToolTip": "dbo.Users [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-23T09:56:11.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SQLQuery2.sql ",
+              "DocumentMoniker": "C:\\Users\\dell\\AppData\\Local\\Temp\\i1web5cj..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\i1web5cj..sql",
+              "ToolTip": "SQLQuery2.sql *",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-23T09:54:03.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Userpage.aspx",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\Userpage.aspx",
+              "RelativeDocumentMoniker": "serviceprovide(project)\\Userpage.aspx",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\Userpage.aspx",
+              "RelativeToolTip": "serviceprovide(project)\\Userpage.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-12T11:39:02.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.aspx",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\main.aspx",
+              "RelativeDocumentMoniker": "serviceprovide(project)\\main.aspx",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\main.aspx",
+              "RelativeToolTip": "serviceprovide(project)\\main.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-23T08:47:59.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyBookings.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\MyBookings.aspx.cs",
+              "RelativeDocumentMoniker": "serviceprovide(project)\\MyBookings.aspx.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\MyBookings.aspx.cs",
+              "RelativeToolTip": "serviceprovide(project)\\MyBookings.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T06:33:19.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookService.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\BookService.aspx.cs",
+              "RelativeDocumentMoniker": "serviceprovide(project)\\BookService.aspx.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\BookService.aspx.cs",
+              "RelativeToolTip": "serviceprovide(project)\\BookService.aspx.cs",
+              "ViewState": "AgIAAPcAAAAAAAAAAAAwwA8BAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T12:55:53.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WorkerDashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\WorkerDashboard.aspx",
+              "RelativeDocumentMoniker": "serviceprovide(project)\\WorkerDashboard.aspx",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\WorkerDashboard.aspx",
+              "RelativeToolTip": "serviceprovide(project)\\WorkerDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-23T09:51:23.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WorkerDashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\WorkerDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "serviceprovide(project)\\WorkerDashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\WorkerDashboard.aspx.cs",
+              "RelativeToolTip": "serviceprovide(project)\\WorkerDashboard.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:51:15.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Workermain.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\Workermain.aspx.cs",
+              "RelativeDocumentMoniker": "serviceprovide(project)\\Workermain.aspx.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\Workermain.aspx.cs",
+              "RelativeToolTip": "serviceprovide(project)\\Workermain.aspx.cs",
+              "ViewState": "AgIAADsAAAAAVLfmh0UawHQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T12:32:55.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SQLQuery1.sql ",
+              "DocumentMoniker": "C:\\Users\\dell\\AppData\\Local\\Temp\\lbil45qv..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\lbil45qv..sql",
+              "ToolTip": "SQLQuery1.sql *",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-23T09:13:55.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "payment.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\payment.aspx.cs",
+              "RelativeDocumentMoniker": "serviceprovide(project)\\payment.aspx.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\payment.aspx.cs",
+              "RelativeToolTip": "serviceprovide(project)\\payment.aspx.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwFcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T08:58:02.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminDashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\AdminDashboard.aspx",
+              "RelativeDocumentMoniker": "serviceprovide(project)\\AdminDashboard.aspx",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\AdminDashboard.aspx",
+              "RelativeToolTip": "serviceprovide(project)\\AdminDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-12T13:05:27.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminDashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\AdminDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "serviceprovide(project)\\AdminDashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\AdminDashboard.aspx.cs",
+              "RelativeToolTip": "serviceprovide(project)\\AdminDashboard.aspx.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T16:09:31.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "main.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\main.aspx.cs",
+              "RelativeDocumentMoniker": "serviceprovide(project)\\main.aspx.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\main.aspx.cs",
+              "RelativeToolTip": "serviceprovide(project)\\main.aspx.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAiwEgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T13:26:17.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "WorkerProfile.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\WorkerProfile.aspx.cs",
+              "RelativeDocumentMoniker": "serviceprovide(project)\\WorkerProfile.aspx.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\WorkerProfile.aspx.cs",
+              "RelativeToolTip": "serviceprovide(project)\\WorkerProfile.aspx.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAqwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T11:51:46.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "wallet.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\wallet.aspx.cs",
+              "RelativeDocumentMoniker": "serviceprovide(project)\\wallet.aspx.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\wallet.aspx.cs",
+              "RelativeToolTip": "serviceprovide(project)\\wallet.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJ8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T12:33:40.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "xiu34biz..sql",
+              "DocumentMoniker": "C:\\Users\\dell\\AppData\\Local\\Temp\\xiu34biz..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\xiu34biz..sql",
+              "ToolTip": "C:\\Users\\dell\\AppData\\Local\\Temp\\xiu34biz..sql",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\xiu34biz..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-13T04:56:17.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "WorkerProfile.aspx",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\WorkerProfile.aspx",
+              "RelativeDocumentMoniker": "serviceprovide(project)\\WorkerProfile.aspx",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\WorkerProfile.aspx",
+              "RelativeToolTip": "serviceprovide(project)\\WorkerProfile.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-12T11:37:08.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "dbo.WorkerProfile.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_DELL_ONEDRIVE_DOCUMENTS_SERVICE_DB.MDF/True/SqlTable/dbo.WorkerProfile.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_DELL_ONEDRIVE_DOCUMENTS_SERVICE_DB.MDF/True/SqlTable/dbo.WorkerProfile.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-12T13:50:54.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Workermain.aspx",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\Workermain.aspx",
+              "RelativeDocumentMoniker": "serviceprovide(project)\\Workermain.aspx",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\Workermain.aspx",
+              "RelativeToolTip": "serviceprovide(project)\\Workermain.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-12T15:49:31.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "aado4g3c..sql",
+              "DocumentMoniker": "C:\\Users\\dell\\AppData\\Local\\Temp\\aado4g3c..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\aado4g3c..sql",
+              "ToolTip": "C:\\Users\\dell\\AppData\\Local\\Temp\\aado4g3c..sql",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\aado4g3c..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-12T13:10:08.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BookService.aspx",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\BookService.aspx",
+              "RelativeDocumentMoniker": "serviceprovide(project)\\BookService.aspx",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\BookService.aspx",
+              "RelativeToolTip": "serviceprovide(project)\\BookService.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-12T12:17:32.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "dbo.Services.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_DELL_ONEDRIVE_DOCUMENTS_SERVICE_DB.MDF/True/SqlTable/dbo.Services.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_DELL_ONEDRIVE_DOCUMENTS_SERVICE_DB.MDF/True/SqlTable/dbo.Services.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-12T13:00:31.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "WorkerBookings.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\WorkerBookings.aspx.cs",
+              "RelativeDocumentMoniker": "serviceprovide(project)\\WorkerBookings.aspx.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\WorkerBookings.aspx.cs",
+              "RelativeToolTip": "serviceprovide(project)\\WorkerBookings.aspx.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T12:33:17.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "mcshxbaj..sql",
+              "DocumentMoniker": "C:\\Users\\dell\\AppData\\Local\\Temp\\mcshxbaj..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\mcshxbaj..sql",
+              "ToolTip": "C:\\Users\\dell\\AppData\\Local\\Temp\\mcshxbaj..sql",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\mcshxbaj..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-12T11:50:00.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Userpage.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\Userpage.aspx.cs",
+              "RelativeDocumentMoniker": "serviceprovide(project)\\Userpage.aspx.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\Userpage.aspx.cs",
+              "RelativeToolTip": "serviceprovide(project)\\Userpage.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T11:39:01.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "11zvnfgx..sql",
+              "DocumentMoniker": "C:\\Users\\dell\\AppData\\Local\\Temp\\11zvnfgx..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\11zvnfgx..sql",
+              "ToolTip": "C:\\Users\\dell\\AppData\\Local\\Temp\\11zvnfgx..sql",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\11zvnfgx..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-12T11:14:28.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "dbo.Workers [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_DELL_ONEDRIVE_DOCUMENTS_SERVICE_DB.MDF/True/SqlTable/dbo.Workers.sql",
+              "ToolTip": "dbo.Workers [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-10T16:01:54.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UserProfile.aspx",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\UserProfile.aspx",
+              "RelativeDocumentMoniker": "serviceprovide(project)\\UserProfile.aspx",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\serviceprovide(project)\\serviceprovide(project)\\UserProfile.aspx",
+              "RelativeToolTip": "serviceprovide(project)\\UserProfile.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-10T13:14:36.938Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+/* ===========================
+   ADMIN DASHBOARD LAYOUT
+=========================== */
+
+body {
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+}
+
+/* ===========================
+   SIDEBAR
+=========================== */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 230px;
+    background: linear-gradient(180deg, #0d6efd, #084298);
+    padding-top: 70px; /* navbar space */
+    overflow-y: auto;
+    z-index: 100;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px 20px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    border-left: 4px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.sidebar a:hover {
+    background-color: rgba(255,255,255,0.15);
+    border-left: 4px solid #ffc107;
+    color: #fff;
+}
+
+/* ===========================
+   MAIN CONTENT
+=========================== */
+.content {
+    margin-left: 230px;
+    padding: 25px;
+    padding-top: 90px; /* navbar space */
+}
+
+/* ===========================
+   SECTION HEADINGS
+=========================== */
+section h3,
+section h4 {
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #212529;
+}
+
+/* ===========================
+   DASHBOARD CARDS
+=========================== */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+.card h6 {
+    color: #6c757d;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.card h3 {
+    font-weight: 700;
+    color: #0d6efd;
+}
+
+/* ===========================
+   GRIDVIEW TABLES
+=========================== */
+.table {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead {
+    background-color: #0d6efd;
+    color: #fff;
+}
+
+.table th {
+    font-weight: 600;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+.table td {
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+/* ===========================
+   ACTION BUTTONS
+=========================== */
+.btn-sm {
+    font-size: 13px;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.btn-info {
+    color: #fff;
+}
+
+.btn-warning {
+    color: #000;
+}
+
+/* ===========================
+   MODAL
+=========================== */
+.modal-content {
+    border-radius: 12px;
+    border: none;
+}
+
+.modal-header {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+.modal-body input {
+    font-size: 14px;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 200px;
+    }
+
+    .content {
+        margin-left: 200px;
+        padding: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+    .sidebar {
+        display: none;
+    }
+
+    .content {
+        margin-left: 0;
+        padding-top: 80px;
+    }
+}

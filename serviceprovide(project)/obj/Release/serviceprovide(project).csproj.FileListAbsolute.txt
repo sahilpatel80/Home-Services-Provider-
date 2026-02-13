@@ -1,0 +1,2 @@
+C:\Users\dell\source\repos\serviceprovide(project)\serviceprovide(project)\obj\Release\serviceprovide(project).csproj.AssemblyReference.cache
+C:\Users\dell\source\repos\serviceprovide(project)\serviceprovide(project)\obj\Release\serviceprovide(project).csproj.CoreCompileInputs.cache
